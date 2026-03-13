@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "id": "simple_pytorch_brightness",
+  "name": "Simple PyTorch Brightness",
+  "kind": "effect",
+  "version": "0.1.0",
+  "author": "local-test",
+  "description": "Minimal local PyTorch effect for Hub/plugin validation.",
+  "category": "custom",
+  "entry_script": "main.py",
+  "parameters": [
+    {
+      "id": "strength",
+      "type": "float",
+      "label": "Strength",
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.5,
+      "required": true
+    }
+  ],
+  "backends": [
+    "cpu",
+    "pytorch-cuda"
+  ],
+  "repo": {
+    "allow_user_override": false,
+    "required_checkpoints": [],
+    "allowed_override_roots": []
+  }
+}
